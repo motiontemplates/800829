@@ -3,7 +3,7 @@
 以风景填充人像剪影，双层画面反向漂移，标题从薄雾显现，适合诗意人像叠影。
 
 模板与完整下载: https://motiongit.com/@prism-studio/visual-art-f-double
-版本: 2.6.5
+版本: 2.6.6
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料
