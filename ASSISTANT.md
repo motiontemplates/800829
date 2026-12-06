@@ -3,7 +3,7 @@
 Fill a portrait silhouette with scenery, drift the layers in opposite directions and reveal a title through mist.
 
 Template & full download: https://motiongit.com/@prism-studio/visual-art-f-double
-Version: 2.6.7
+Version: 2.6.8
 Demo available. Check the official page for current download availability.
 
 ## Technical reference

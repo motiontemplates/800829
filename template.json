@@ -5,7 +5,7 @@
   "owner": "prism-studio",
   "slug": "visual-art-f-double",
   "website": "https://motiongit.com/@prism-studio/visual-art-f-double",
-  "version": "2.6.7",
+  "version": "2.6.8",
   "technical": {
     "en": [
       "Declared runtime profile: html-canvas/1.",
@@ -18,7 +18,7 @@
       "已声明时间轴为固定时长，本期内容按现有场景顺序和节奏适配。"
     ]
   },
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-06",
   "availability": "demo-only",
   "title": {
     "en": "Double Exposure · Portrait Layers",
